@@ -10,6 +10,7 @@ I develop minecraft mods for fun, mainly on 1.7.10.
 
 I also enjoy using FreeCAD and KiCad and i'm looking to participate in hackathons asap!
 Most of my code is handwritten, as i find coding mods fun. Although i do use AI in writing firmware most of the time, and i don't hold any strong opinions for or against AI.
+
 Jo bhi hoga vo dekhi jayegi.
 
 Aspiring for IDC and M.Des!
